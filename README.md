@@ -21,7 +21,7 @@ Tuned by default for **Hebrew telephone recordings** (8 kHz, `telephony` model),
    - **Keys** -> **Add key** -> **Create new key** -> **JSON**
    - Save the file as `credentials.json` in the project folder
      (it is listed in `.gitignore` - **never commit it**). See `credentials.example.json` for the expected format.
-3. Python 3.9+
+3. Python 3.10+
 
 ## Installation
 
